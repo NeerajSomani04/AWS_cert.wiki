@@ -18,3 +18,14 @@ We use the term "workload" to identify a set of components that together deliver
 Milestones mark key changes in your architecture as it evolves throughout the product lifecycle (design, testing, go live, and in production).
 We think about "architecture" as being how components work together in a workload. 
 Within an organization the technology portfolio is the collection of workloads that are required for the business to operate.
+
+When architecting workloads you make trade-offs between pillars based upon your
+business context. These business decisions can drive your engineering priorities.
+You might optimize to reduce cost at the expense of reliability in development
+environments, or, for mission-critical solutions, you might optimize reliability with
+increased costs. In ecommerce solutions, performance can affect revenue and
+customer propensity to buy. Security and operational excellence are generally not
+traded-off against the other pillars.
+
+Enterprise Architecture are composed of a set of roles such as Technical Architect (infrastructure), Solutions Architect (software), Data Architect, Networking Architect, and Security Architect. Often these teams use TOGAF or the Zachman Framework as part of an enterprise architecture capability.
+
