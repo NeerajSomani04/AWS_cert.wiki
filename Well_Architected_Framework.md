@@ -6,8 +6,8 @@ The process for reviewing an architecture is a constructive conversation about a
 
 ## 5 Pillars of Well Architecture -->
 
-### Cost Optimization --> The ability to run systems to deliver business value at the lowest price point.
-### Operational Excellence --> The ability to run and monitor systems to deliver business value and to continually improve supporting processes and procedures.
+### Cost Optimization ### --> The ability to run systems to deliver business value at the lowest price point.
+### Operational Excellence ### --> The ability to run and monitor systems to deliver business value and to continually improve supporting processes and procedures.
 ### Reliability --> The ability of a system to recover from infrastructure or service disruptions, dynamically acquire computing resources to meet demand, and mitigate disruptions such as misconfigurations or transient network issues.
 ### Performance Efficiency --> The ability to use computing resources efficiently to meet system requirements, and to maintain that efficiency as demand changes and technologies evolve.
 ### Security --> The ability to protect information, systems, and assets while delivering business value through risk assessments and mitigation strategies.
